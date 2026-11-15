@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: https://codeberg.org/shrimple/OuchBrowser.NET/issues\n"
-"POT-Creation-Date: 2026-10-01 01:57+0000\n"
+"POT-Creation-Date: 2026-11-13 01:43+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -96,8 +96,8 @@ msgid ""
 msgstr ""
 
 #: OuchBrowser/Data/one.lunaris.OuchBrowser.metainfo.xml:6
-#: OuchBrowser/Data/UI/Window.blp:7 OuchBrowser/Data/UI/Window.blp:36
-#: OuchBrowser/Data/UI/Window.blp:267
+#: OuchBrowser/Data/UI/Window.blp:7 OuchBrowser/Data/UI/Window.blp:34
+#: OuchBrowser/Data/UI/Window.blp:265
 msgid "Ouch Browser"
 msgstr ""
 
@@ -141,7 +141,7 @@ msgid "Go"
 msgstr ""
 
 #: OuchBrowser/Data/UI/Preferences.blp:23
-#: OuchBrowser/Data/UI/Preferences.blp:36 OuchBrowser/Data/UI/Window.blp:627
+#: OuchBrowser/Data/UI/Preferences.blp:36 OuchBrowser/Data/UI/Window.blp:634
 msgid "Preferences"
 msgstr ""
 
@@ -262,85 +262,85 @@ msgstr ""
 msgid "New Bang…"
 msgstr ""
 
-#: OuchBrowser/Data/UI/Window.blp:60
+#: OuchBrowser/Data/UI/Window.blp:58
 msgid "Hide Sidebar"
 msgstr ""
 
-#: OuchBrowser/Data/UI/Window.blp:131 OuchBrowser/Data/UI/Window.blp:150
-#: OuchBrowser/Data/UI/Window.blp:584 OuchBrowser/Data/UI/Window.blp:645
+#: OuchBrowser/Data/UI/Window.blp:129 OuchBrowser/Data/UI/Window.blp:148
+#: OuchBrowser/Data/UI/Window.blp:591 OuchBrowser/Data/UI/Window.blp:652
 msgid "New Tab"
 msgstr ""
 
-#: OuchBrowser/Data/UI/Window.blp:205 OuchBrowser/View.cs:431
+#: OuchBrowser/Data/UI/Window.blp:203 OuchBrowser/View.cs:431
 msgid "Close Tab"
 msgstr ""
 
-#: OuchBrowser/Data/UI/Window.blp:285
+#: OuchBrowser/Data/UI/Window.blp:283
 msgid "Show Sidebar"
 msgstr ""
 
-#: OuchBrowser/Data/UI/Window.blp:442
+#: OuchBrowser/Data/UI/Window.blp:449
 msgid "Menu"
 msgstr ""
 
-#: OuchBrowser/Data/UI/Window.blp:455
+#: OuchBrowser/Data/UI/Window.blp:462
 msgid "Back"
 msgstr ""
 
-#: OuchBrowser/Data/UI/Window.blp:467
+#: OuchBrowser/Data/UI/Window.blp:474
 msgid "Forward"
 msgstr ""
 
-#: OuchBrowser/Data/UI/Window.blp:479 OuchBrowser/View.cs:110
+#: OuchBrowser/Data/UI/Window.blp:486 OuchBrowser/View.cs:110
 #: OuchBrowser/View.cs:193
 msgid "Refresh"
 msgstr ""
 
-#: OuchBrowser/Data/UI/Window.blp:497
+#: OuchBrowser/Data/UI/Window.blp:504
 msgid "Reveal Command Palette"
 msgstr ""
 
-#: OuchBrowser/Data/UI/Window.blp:516 OuchBrowser/View.cs:468
+#: OuchBrowser/Data/UI/Window.blp:523 OuchBrowser/View.cs:468
 msgid "Copy Link"
 msgstr ""
 
-#: OuchBrowser/Data/UI/Window.blp:527
+#: OuchBrowser/Data/UI/Window.blp:534
 msgid "Website Settings"
 msgstr ""
 
-#: OuchBrowser/Data/UI/Window.blp:543
+#: OuchBrowser/Data/UI/Window.blp:550
 msgid "No Website Settings Available"
 msgstr ""
 
-#: OuchBrowser/Data/UI/Window.blp:562
+#: OuchBrowser/Data/UI/Window.blp:569
 msgid "Archive"
 msgstr ""
 
-#: OuchBrowser/Data/UI/Window.blp:594
+#: OuchBrowser/Data/UI/Window.blp:601
 msgid "New…"
 msgstr ""
 
-#: OuchBrowser/Data/UI/Window.blp:619 OuchBrowser/Data/UI/Window.blp:638
+#: OuchBrowser/Data/UI/Window.blp:626 OuchBrowser/Data/UI/Window.blp:645
 msgid "New Window"
 msgstr ""
 
-#: OuchBrowser/Data/UI/Window.blp:623
+#: OuchBrowser/Data/UI/Window.blp:630
 msgid "View All Tabs"
 msgstr ""
 
-#: OuchBrowser/Data/UI/Window.blp:628
+#: OuchBrowser/Data/UI/Window.blp:635
 msgid "About Ouch Browser"
 msgstr ""
 
-#: OuchBrowser/Data/UI/Window.blp:633
+#: OuchBrowser/Data/UI/Window.blp:640
 msgid "History"
 msgstr ""
 
-#: OuchBrowser/Data/UI/Window.blp:634
+#: OuchBrowser/Data/UI/Window.blp:641
 msgid "Downloads"
 msgstr ""
 
-#: OuchBrowser/Data/UI/Window.blp:642
+#: OuchBrowser/Data/UI/Window.blp:649
 msgid "New Folder"
 msgstr ""
 
@@ -371,7 +371,7 @@ msgid "OK"
 msgstr ""
 
 #: OuchBrowser/View.cs:329 OuchBrowser/View.cs:357 OuchBrowser/Window.cs:102
-#: OuchBrowser/Window.cs:477
+#: OuchBrowser/Window.cs:481
 msgid "Cancel"
 msgstr ""
 
@@ -379,7 +379,7 @@ msgstr ""
 msgid "Expand Tab"
 msgstr ""
 
-#: OuchBrowser/View.cs:472 OuchBrowser/Window.cs:435
+#: OuchBrowser/View.cs:472 OuchBrowser/Window.cs:439
 msgid "Link Copied"
 msgstr ""
 
@@ -402,27 +402,27 @@ msgstr ""
 #. Ouch Browser's credits. See
 #. <https://gnome.pages.gitlab.gnome.org/libadwaita/doc/1-latest/class.AboutDialog.html#credits-and-acknowledgements>
 #. for more details.
-#: OuchBrowser/Window.cs:253
+#: OuchBrowser/Window.cs:257
 msgid "translator-credits"
 msgstr ""
 
-#: OuchBrowser/Window.cs:258
+#: OuchBrowser/Window.cs:262
 msgid "Icon design by"
 msgstr ""
 
-#: OuchBrowser/Window.cs:259
+#: OuchBrowser/Window.cs:263
 msgid "Lunaris Technologies members"
 msgstr ""
 
-#: OuchBrowser/Window.cs:263
+#: OuchBrowser/Window.cs:267
 msgid "Inspired by"
 msgstr ""
 
-#: OuchBrowser/Window.cs:472
+#: OuchBrowser/Window.cs:476
 msgid "Launch Web Inspector?"
 msgstr ""
 
-#: OuchBrowser/Window.cs:474
+#: OuchBrowser/Window.cs:478
 msgid ""
 "You have attempted to launch the web inspector, but you do not have it "
 "enabled.\n"
@@ -434,6 +434,6 @@ msgid ""
 "Are you sure you want to continue?"
 msgstr ""
 
-#: OuchBrowser/Window.cs:478
+#: OuchBrowser/Window.cs:482
 msgid "Enable in Preferences"
 msgstr ""
